@@ -1,0 +1,15 @@
+EUROMOON - BOARDINGLIJST
+Reis: Parijs -> Madrid
+Vertrek: 2026-03-05T12:30
+Trein: Class 373 (wagons: 1/12)
+----------------------------------
+Personeel:
+- BESTUURDER: Jan Peeters | Certs: [Veiligheid]
+- STEWARD: Sara Ali | Certs: [Toerisme]
+- STEWARD: Tom Janssens | Certs: [Veiligheid]
+- STEWARD: Lina Rossi | Certs: [Toerisme]
+----------------------------------
+Passagiers:
+1) reda chemali | RRN: 04050469889 | Geboorte: 2004-05-08 | Klasse: FIRST
+----------------------------------
+Totaal tickets: 1

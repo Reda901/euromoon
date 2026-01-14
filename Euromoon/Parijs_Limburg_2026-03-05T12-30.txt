@@ -1,0 +1,15 @@
+EUROMOON - BOARDINGLIJST
+Reis: Parijs -> Limburg
+Vertrek: 2026-03-05T12:30
+Trein: Class 374 (wagons: 2/14)
+----------------------------------
+Personeel:
+- BESTUURDER: Jan Peeters | Certs: [Veiligheid]
+- STEWARD: Sara Ali | Certs: [Toerisme]
+- STEWARD: Tom Janssens | Certs: [Veiligheid]
+- STEWARD: Lina Rossi | Certs: [Toerisme]
+----------------------------------
+Passagiers:
+1) reda fff | RRN: 04060885698 | Geboorte: 2004-05-06 | Klasse: SECOND
+----------------------------------
+Totaal tickets: 1
